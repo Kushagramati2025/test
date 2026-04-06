@@ -14,6 +14,7 @@ data = [
     (3, "Charlie", "IT", 70000),
     (4, "David", "HR", 30000),
     (5, "Eve", "Finance", 90000)
+    
 ]
 
 columns = ["id", "name", "department", "salary"]
